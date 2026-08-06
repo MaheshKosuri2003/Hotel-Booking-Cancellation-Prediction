@@ -1,5 +1,7 @@
 # 🏨 Hotel Booking Cancellation Prediction
 
+App LINK:https://hotel-booking-cancellation-prediction-hxyaw3shkkwpqfodtosqlj.streamlit.app/
+
 An end-to-end Data Science project that predicts whether a hotel booking will be cancelled before check-in using Machine Learning. The project includes Exploratory Data Analysis (EDA), data preprocessing, feature engineering, model training, evaluation, and deployment using Streamlit.
 
 ---
